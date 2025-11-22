@@ -1,0 +1,60 @@
+/* style.css */
+
+/* Chat container */
+.chat-box {
+    border-radius: 10px;
+    padding: 10px;
+    margin-bottom: 10px;
+    max-width: 80%;
+    font-family: "Arial", sans-serif;
+    font-size: 16px;
+}
+
+/* User message */
+.user-msg {
+    background-color: #DCF8C6;
+    text-align: left;
+    margin-left: auto;
+    margin-right: 0;
+}
+
+/* Bot message */
+.bot-msg {
+    background-color: #F1F0F0;
+    text-align: left;
+    margin-left: 0;
+    margin-right: auto;
+}
+
+/* Scrollable chat history */
+.chat-history {
+    max-height: 400px;
+    overflow-y: auto;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    background-color: #ffffff;
+}
+
+/* Buttons */
+div.stButton > button {
+    background-color: #4CAF50;
+    color: white;
+    border-radius: 8px;
+    padding: 6px 12px;
+    font-size: 16px;
+    margin-top: 5px;
+}
+
+/* Input box */
+div.stTextInput > input {
+    border-radius: 8px;
+    padding: 6px;
+    font-size: 16px;
+}
+
+/* Map container */
+.leaflet-container {
+    border-radius: 12px;
+    border: 1px solid #ccc;
+}
