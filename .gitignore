@@ -1,0 +1,19 @@
+a# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.env
+*.venv
+env/
+venv/
+*.log
+
+# Streamlit / temporary
+.streamlit/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VSCode
+.vscode/
